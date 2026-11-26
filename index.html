@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="PixelForge Studio creates premium, modern websites for businesses worldwide. Explore our website designs and start your project.">
+<title>PixelForge Studio | Websites That Build Businesses</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#090b0f;
+  --panel:#11151c;
+  --panel2:#171d26;
+  --gold:#d8ad62;
+  --gold2:#f2d39b;
+  --white:#f5f5f2;
+  --muted:#a2a8b1;
+  --line:rgba(255,255,255,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--white);line-height:1.7}
+a{text-decoration:none;color:inherit}
+button{font:inherit}
+.container{width:min(1160px,90%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(9,11,15,.94);backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;font-size:23px;letter-spacing:-1px}
+.logo span{color:var(--gold)}
+.nav-links{display:flex;gap:30px;align-items:center}
+.nav-links a{font-size:13px;color:var(--muted);transition:.2s}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#17130c;padding:12px 21px;border-radius:4px;font-weight:800;font-size:13px;transition:.25s;border:1px solid var(--gold)}
+.nav-cta:hover,.btn:hover{background:var(--gold2);transform:translateY(-2px)}
+.menu-btn{display:none;background:none;color:white;border:0;font-size:26px;cursor:pointer}
+.hero{min-height:660px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 75% 45%,rgba(216,173,98,.12),transparent 45%),linear-gradient(110deg,#090b0f 50%,#121720)}
+.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid rgba(216,173,98,.13);border-radius:50%;right:5%;top:14%;box-shadow:0 0 0 55px rgba(216,173,98,.025),0 0 0 110px rgba(216,173,98,.02)}
+.hero-content{max-width:720px;position:relative;z-index:1;padding:95px 0}
+.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:800;margin-bottom:23px}
+h1,h2,h3{line-height:1.15}
+h1{font-family:'Playfair Display',serif;font-size:clamp(45px,7vw,78px);letter-spacing:-2px;margin-bottom:23px}
+h1 span{color:var(--gold)}
+.hero p{max-width:570px;color:var(--muted);font-size:16px;margin-bottom:32px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.btn-outline{display:inline-flex;align-items:center;justify-content:center;padding:12px 21px;border:1px solid var(--line);border-radius:4px;font-size:13px;font-weight:700}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+.hero-note{margin-top:45px;color:var(--muted);font-size:12px}
+.hero-note strong{color:var(--white)}
+section{padding:95px 0}
+.section-head{text-align:center;max-width:650px;margin:0 auto 45px}
+.section-head h2{font-family:'Playfair Display',serif;font-size:clamp(32px,4vw,46px);margin-bottom:13px}
+.section-head p{color:var(--muted);font-size:14px}
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0e1218}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:30px 0;text-align:center}
+.stat strong{display:block;color:var(--gold);font-size:28px}
+.stat span{font-size:12px;color:var(--muted)}
+.projects{background:#0c1016}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.project-card{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:.3s}
+.project-card:hover{transform:translateY(-6px);border-color:rgba(216,173,98,.5)}
+.project-art{height:190px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.project-art:before,.project-art:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.13);border-radius:50%;width:190px;height:190px}
+.project-art:after{width:260px;height:260px}
+.project-art span{font-family:'Playfair Display',serif;font-size:27px;font-weight:700;position:relative;z-index:1;text-shadow:0 3px 12px #0008}
+.construction{background:linear-gradient(135deg,#152536,#465b67)}
+.restaurant{background:linear-gradient(135deg,#38241c,#9a6540)}
+.realestate{background:linear-gradient(135deg,#1a2832,#54707c)}
+.cleaning{background:linear-gradient(135deg,#153c35,#599c7a)}
+.beauty{background:linear-gradient(135deg,#493038,#b17d83)}
+.automotive{background:linear-gradient(135deg,#181b21,#686b72)}
+.project-info{padding:22px}
+.project-category{font-size:10px;color:var(--gold);text-transform:uppercase;letter-spacing:2px;font-weight:800}
+.project-info h3{font-size:20px;margin:8px 0}
+.project-info p{font-size:12px;color:var(--muted);min-height:58px}
+.project-link{display:inline-block;margin-top:17px;color:var(--gold);font-size:12px;font-weight:800}
+.project-link:hover{color:var(--gold2)}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.service{padding:27px;background:var(--panel);border:1px solid var(--line);border-radius:7px}
+.service-icon{font-size:25px;margin-bottom:15px}
+.service h3{font-size:17px;margin-bottom:9px}
+.service p{font-size:13px;color:var(--muted)}
+.process{background:var(--panel)}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{border-top:2px solid var(--gold);padding-top:20px}
+.step b{font-size:12px;color:var(--gold);letter-spacing:2px}
+.step h3{font-size:17px;margin:13px 0 8px}
+.step p{font-size:12px;color:var(--muted)}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:start}
+.contact-copy h2{font-family:'Playfair Display',serif;font-size:43px;margin-bottom:18px}
+.contact-copy p{color:var(--muted);font-size:14px;margin-bottom:25px}
+.contact-detail{margin-top:18px;color:var(--muted);font-size:13px}
+.contact-detail strong{color:var(--white)}
+.contact-form{background:var(--panel);border:1px solid var(--line);padding:30px;border-radius:8px}
+.contact-form label{display:block;font-size:11px;color:var(--muted);margin-bottom:7px}
+.contact-form input,.contact-form select,.contact-form textarea{width:100%;background:#0b0f15;border:1px solid var(--line);padding:13px;color:white;border-radius:4px;margin-bottom:16px;font:inherit;font-size:13px}
+.contact-form textarea{min-height:110px;resize:vertical}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{outline:1px solid var(--gold)}
+.contact-form button{width:100%;cursor:pointer}
+footer{padding:30px 0;border-top:1px solid var(--line);background:#07090c}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer p{font-size:11px;color:var(--muted)}
+footer .logo{font-size:19px}
+@media(max-width:800px){
+ .nav-links{display:none;position:absolute;top:78px;left:0;width:100%;padding:25px 5%;background:#0b0e13;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}
+ .nav-links.open{display:flex}
+ .menu-btn{display:block}
+ .nav-cta{display:none}
+ .project-grid{grid-template-columns:repeat(2,1fr)}
+ .services-grid{grid-template-columns:repeat(2,1fr)}
+ .process-grid{grid-template-columns:repeat(2,1fr)}
+ .contact-grid{grid-template-columns:1fr;gap:30px}
+}
+@media(max-width:540px){
+ section{padding:70px 0}
+ .hero{min-height:590px}
+ .hero-content{padding:75px 0}
+ .project-grid,.services-grid{grid-template-columns:1fr}
+ .project-art{height:175px}
+ .stats-grid{grid-template-columns:1fr;gap:20px}
+ .process-grid{grid-template-columns:1fr}
+ .contact-copy h2{font-size:35px}
+ .contact-form{padding:20px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="container nav">
+  <a href="#" class="logo">PIXEL<span>FORGE</span></a>
+  <nav class="nav-links" id="navLinks">
+   <a href="#home">Home</a>
+   <a href="#projects">Our Work</a>
+   <a href="#services">Services</a>
+   <a href="#process">How It Works</a>
+   <a href="#contact">Contact</a>
+  </nav>
+  <a class="nav-cta" href="#contact">Start a Project</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-content">
+   <div class="eyebrow">Independent Web Design Studio</div>
+   <h1>We Build Digital Experiences That <span>Move Business Forward.</span></h1>
+   <p>PixelForge Studio designs modern, professional and responsive websites that help businesses establish their online presence, showcase their services and connect with customers worldwide.</p>
+   <div class="hero-actions">
+    <a class="btn" href="#projects">Explore Our Work</a>
+    <a class="btn-outline" href="#contact">Let's Discuss Your Project</a>
+   </div>
+   <div class="hero-note"><strong>Thoughtful design.</strong> Clean development. Business-focused websites.</div>
+  </div>
+ </div>
+</section>
+
+<div class="stats">
+ <div class="container stats-grid">
+  <div class="stat"><strong>06</strong><span>Live Website Demonstrations</span></div>
+  <div class="stat"><strong>100%</strong><span>Responsive Design Focus</span></div>
+  <div class="stat"><strong>Worldwide</strong><span>Clients Welcome</span></div>
+ </div>
+</div>
+
+<section class="projects" id="projects">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow">Selected Projects</div>
+   <h2>Explore Our Work</h2>
+   <p>Discover a selection of website concepts created for different industries. Each project demonstrates a distinct visual direction and business experience.</p>
+  </div>
+  <div class="project-grid">
+   <article class="project-card">
+    <div class="project-art construction"><span>BUILDCORE</span></div>
+    <div class="project-info">
+     <div class="project-category">Construction</div>
+     <h3>BuildCore Construction</h3>
+     <p>A confident construction website concept highlighting services, projects and customer enquiries.</p>
+     <a class="project-link" href="https://pixelforge-construction.vercel.app/" target="_blank" rel="noopener">View Live Website ↗</a>
+    </div>
+   </article>
+   <article class="project-card">
+    <div class="project-art restaurant"><span>SAVORA</span></div>
+    <div class="project-info">
+     <div class="project-category">Restaurant & Hospitality</div>
+     <h3>Savora Restaurant</h3>
+     <p>An elegant restaurant concept with menu presentation, food gallery and reservation enquiries.</p>
+     <a class="project-link" href="https://pixelforge-restaurant.vercel.app/" target="_blank" rel="noopener">View Live Website ↗</a>
+    </div>
+   </article>
+   <article class="project-card">
+    <div class="project-art realestate"><span>HAVEN ESTATES</span></div>
+    <div class="project-info">
+     <div class="project-category">Real Estate</div>
+     <h3>Haven Estates</h3>
+     <p>A property showcase with sample listings, search filters and property enquiry features.</p>
+     <a class="project-link" href="https://pixelforge-real-estate.vercel.app/" target="_blank" rel="noopener">View Live Website ↗</a>
+    </div>
+   </article>
+   <article class="project-card">
+    <div class="project-art cleaning"><span>PURESPACE</span></div>
+    <div class="project-info">
+     <div class="project-category">Cleaning Services</div>
+     <h3>PureSpace Cleaning</h3>
+     <p>A clean service-business concept presenting cleaning packages, booking enquiries and company information.</p>
+     <a class="project-link" href="https://pixelforge-cleaning.vercel.app/" target="_blank" rel="noopener">View Live Website ↗</a>
+    </div>
+   </article>
+   <article class="project-card">
+    <div class="project-art beauty"><span>LUXEGLOW</span></div>
+    <div class="project-info">
+     <div class="project-category">Beauty & Wellness</div>
+     <h3>LuxeGlow Beauty Studio</h3>
+     <p>A refined beauty studio concept showcasing treatments, service packages and appointment enquiries.</p>
+     <a class="project-link" href="https://pixelforge-beauty.vercel.app/" target="_blank" rel="noopener">View Live Website ↗</a>
+    </div>
+   </article>
+   <article class="project-card">
+    <div class="project-art automotive"><span>AUTOPRIME</span></div>
+    <div class="project-info">
+     <div class="project-category">Automotive</div>
+     <h3>AutoPrime Motors</h3>
+     <p>A dealership concept featuring vehicle inventory, search filters and vehicle enquiry options.</p>
+     <a class="project-link" href="https://pixelforge-automotive.vercel.app/" target="_blank" rel="noopener">View Live Website ↗</a>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="services">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow">What We Do</div>
+   <h2>Websites Designed Around Your Business</h2>
+   <p>From a simple business presence to a tailored customer experience, we help turn your ideas into a professional website.</p>
+  </div>
+  <div class="services-grid">
+   <div class="service"><div class="service-icon">✦</div><h3>Business Websites</h3><p>Professional websites that introduce your business, explain your services and help customers contact you.</p></div>
+   <div class="service"><div class="service-icon">◈</div><h3>Website Redesign</h3><p>Refresh an outdated website with a cleaner layout, improved presentation and responsive experience.</p></div>
+   <div class="service"><div class="service-icon">▣</div><h3>Landing Pages</h3><p>Focused pages for products, services, campaigns and business promotions.</p></div>
+   <div class="service"><div class="service-icon">⌘</div><h3>Responsive Development</h3><p>Layouts designed to work across mobile phones, tablets, laptops and desktop screens.</p></div>
+   <div class="service"><div class="service-icon">◎</div><h3>Contact & Enquiry Features</h3><p>Convenient contact forms, booking enquiries and customer communication options.</p></div>
+   <div class="service"><div class="service-icon">↗</div><h3>Website Deployment</h3><p>Assistance publishing your finished website and connecting your own custom domain.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="process" id="process">
+ <div class="container">
+  <div class="section-head">
+   <div class="eyebrow">Our Approach</div>
+   <h2>A Simple, Clear Process</h2>
+   <p>From the first conversation to the final handover, every project follows a clear process.</p>
+  </div>
+  <div class="process-grid">
+   <div class="step"><b>01 / DISCOVER</b><h3>Understand Your Business</h3><p>We discuss your goals, audience, content, features and design preferences.</p></div>
+   <div class="step"><b>02 / DESIGN</b><h3>Shape the Experience</h3><p>We plan the website structure and tailor the visual design to your brand.</p></div>
+   <div class="step"><b>03 / DEVELOP</b><h3>Build & Review</h3><p>We develop the website, test its features and share it for your feedback.</p></div>
+   <div class="step"><b>04 / DELIVER</b><h3>Launch Your Website</h3><p>After approval, we publish the website and provide the agreed handover materials.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="container contact-grid">
+  <div class="contact-copy">
+   <div class="eyebrow">Let's Work Together</div>
+   <h2>Have a Project in Mind?</h2>
+   <p>Tell us about your business and the website you need. Whether you're starting from scratch or improving an existing site, we'd be happy to discuss your project.</p>
+   <div class="contact-detail"><strong>Studio:</strong> PixelForge Studio</div>
+   <div class="contact-detail"><strong>Availability:</strong> Worldwide enquiries welcome</div>
+   <div class="contact-detail"><strong>Project enquiries:</strong> Use the form to get started</div>
+  </div>
+  <form class="contact-form" id="contactForm">
+   <label for="name">Your Name</label>
+   <input id="name" name="name" type="text" placeholder="Enter your name" required>
+   <label for="email">Email Address</label>
+   <input id="email" name="email" type="email" placeholder="you@example.com" required>
+   <label for="business">Business or Industry</label>
+   <input id="business" name="business" type="text" placeholder="e.g. Restaurant, Construction">
+   <label for="service">What Do You Need?</label>
+   <select id="service" name="service" required>
+    <option value="">Select a service</option>
+    <option>New Business Website</option>
+    <option>Website Redesign</option>
+    <option>Landing Page</option>
+    <option>Custom Website Features</option>
+    <option>Other Project</option>
+   </select>
+   <label for="message">Tell Us About Your Project</label>
+   <textarea id="message" name="message" placeholder="Describe your business and what you would like your website to do..." required></textarea>
+   <button class="btn" type="submit">Prepare Project Enquiry ↗</button>
+   <p style="font-size:10px;color:#a2a8b1;margin-top:12px">Your email application will open with your enquiry prepared. You can review and send it from there.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container footer-inner">
+  <a href="#" class="logo">PIXEL<span>FORGE</span></a>
+  <p>© <span id="year"></span> PixelForge Studio. All rights reserved.</p>
+  <p>Independent Web Design Studio · Worldwide</p>
+ </div>
+</footer>
+
+<script>
+const menuBtn=document.getElementById("menuBtn");
+const navLinks=document.getElementById("navLinks");
+
+menuBtn.addEventListener("click",()=>{
+ navLinks.classList.toggle("open");
+ menuBtn.textContent=navLinks.classList.contains("open")?"×":"☰";
+});
+
+navLinks.querySelectorAll("a").forEach(link=>{
+ link.addEventListener("click",()=>{
+  navLinks.classList.remove("open");
+  menuBtn.textContent="☰";
+ });
+});
+
+document.getElementById("year").textContent=new Date().getFullYear();
+
+document.getElementById("contactForm").addEventListener("submit",function(event){
+ event.preventDefault();
+
+ const name=document.getElementById("name").value.trim();
+ const email=document.getElementById("email").value.trim();
+ const business=document.getElementById("business").value.trim();
+ const service=document.getElementById("service").value;
+ const message=document.getElementById("message").value.trim();
+
+ const subject=encodeURIComponent("New PixelForge Studio Project Enquiry");
+ const body=encodeURIComponent(
+  "Hello PixelForge Studio,\n\n"+
+  "Name: "+name+"\n"+
+  "Email: "+email+"\n"+
+  "Business / Industry: "+(business||"Not provided")+"\n"+
+  "Service: "+service+"\n\n"+
+  "Project Details:\n"+message+"\n\n"+
+  "Sent through the PixelForge Studio website."
+ );
+
+ window.location.href="mailto:inquirypixelforgestudio@gmail.com?subject="+subject+"&body="+body;
+});
+</script>
+</body>
+</html>
